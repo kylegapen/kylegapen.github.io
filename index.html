@@ -273,6 +273,12 @@
   .gbar i{height:6px;border-radius:9px;background:#1d2026;overflow:hidden}
   .gbar i b{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
   .gbar s{text-decoration:none;color:var(--text);font-family:"JetBrains Mono",monospace;font-size:.6rem;text-align:right}
+  .rng .rng-t{font-family:"JetBrains Mono",monospace;font-size:8px;letter-spacing:.1em;fill:#9e978a}
+  .visual.shot{background:#0b0b0a}
+  .visual.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(.85) contrast(1.05);transition:transform .6s}
+  .wcard:hover .visual.shot img{transform:scale(1.04)}
+  .visual.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,rgba(7,7,7,.3))}
+  .shot-tag{position:absolute;right:10px;top:10px;z-index:1;font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.14em;color:var(--accent2);background:rgba(7,7,7,.75);border:1px solid var(--line2);padding:4px 8px;border-radius:6px}
   /* Skills */
   .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .skill .ic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;margin-bottom:16px;background:linear-gradient(140deg,rgba(168,145,108,.18),rgba(168,145,108,.04));border:1px solid rgba(168,145,108,.25);color:var(--accent2)}
@@ -627,7 +633,7 @@
   <section id="work">
     <div class="sec-head reveal">
       <div><div class="mono">05 / Selected work</div><h2>Things I've built &amp; scoped</h2></div>
-      <p>A live product with its case study and PRD, a product teardown, and a prototype in development.</p>
+      <p>Two live products, a case study and PRD, and a prototype in development.</p>
       <div class="sec-num">05</div>
     </div>
     <div class="work">
@@ -664,27 +670,27 @@
       </article>
 
       <article class="wcard reveal">
-        <div class="visual">
-          <div class="viz">
-            <div class="rpt">
-              <div class="rpt-h">RMS REPORT <span>NIBRS GAP</span></div>
-              <div class="rpt-r ok"><i>✓</i>General info</div>
-              <div class="rpt-r ok"><i>✓</i>Persons &amp; property</div>
-              <div class="rpt-r bad"><i>✕</i>Offense: Completed <b>link blocked</b></div>
-              <div class="rpt-r warn"><i>!</i>Workaround: Attempted</div>
-            </div>
-          </div>
+        <div class="visual shot">
+          <img src="range-day-3d.jpg" alt="Range Day 3D view of a USPSA wall and port field course" loading="lazy">
+          <span class="shot-tag">3D STAGE VIEW</span>
         </div>
         <div class="body">
-          <div class="metric"><i></i>Product teardown</div>
-          <h3>Mark43 Product Teardown</h3>
+          <div class="metric live"><i></i>Live product</div>
+          <h3>Range Day</h3>
           <dl>
-            <dt>What</dt><dd>A teardown of Mark43's cloud-native CAD/RMS platform, combining public research with my firsthand experience as a patrol officer using the RMS in the field.</dd>
-            <dt>Key finding</dt><dd>Offense-status and evidence-linking logic conflicts with NIBRS requirements, forcing officers into a workaround that hurts downstream data accuracy.</dd>
-            <dt>Deliverables</dt><dd>User segments, personas, a journey map, strengths and weaknesses, market trends, four recommendations, and key metrics to track.</dd>
+            <dt>What</dt><dd>An installable web app for planning shooting qualifications, drills, and stages in 3D.</dd>
+            <dt>Features</dt><dd>Stage builder, scoring with par time, hits, and misses, safety lines of fire, stage templates, and printable half-sheet lane cards. Works offline after the first visit.</dd>
+            <dt>Contribution</dt><dd>Owned it end to end: scoped the features, built it with AI-assisted development, and iterated through 13 versions.</dd>
           </dl>
-          <div class="tags"><span>Personas</span><span>Journey map</span><span>Market analysis</span><span>Metrics</span></div>
-          <div><a class="btn primary" href="mark43-teardown.pdf" target="_blank">Read the teardown <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="tags"><span>3D stage builder</span><span>Scoring</span><span>Offline app</span><span>Instructor tools</span></div>
+          <div class="docs">
+            <a class="doc" href="range-day-lane-card.pdf" target="_blank">
+              <span class="doc-ic"><svg><use href="#i-sprint"/></svg></span>
+              <span class="doc-t"><b>Lane card sample</b><small>USPSA wall and port course · printable PDF</small></span>
+              <span class="doc-go">View <svg><use href="#i-arrow"/></svg></span>
+            </a>
+          </div>
+          <div><a class="btn primary" href="https://range-day.netlify.app/" target="_blank">Open the app <svg><use href="#i-arrow"/></svg></a></div>
         </div>
       </article>
 
